@@ -53,7 +53,8 @@ ACCESS_CODE = os.environ.get("ACCESS_CODE", "").strip()
 TURNSTILE_SECRET = os.environ.get("TURNSTILE_SECRET", "").strip()
 ADMIN_KEY = os.environ.get("ADMIN_KEY", "").strip()
 
-app = FastAPI(title="ClearClaims Hail Report API", version="2.0")
+app = FastAPI(title="ClearClaims Hail Report API", version="2.0",
+              docs_url=None, redoc_url=None, openapi_url=None)  # no public API docs (audit Dec 2026)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=ALLOWED_ORIGINS or ["*"],
