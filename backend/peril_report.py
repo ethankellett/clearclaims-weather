@@ -98,7 +98,7 @@ def build_report_html_generic(data: dict, font_dir: str | None = None) -> str:
   </div>
   <div style="background:#0c1a30; padding:11px 44px; border-top:1px solid #1c2c44; display:flex; align-items:center; justify-content:space-between;">
     <div style="font-family:'DM Serif Display',serif; font-size:20px; color:#fff; letter-spacing:.01em;">{data["reportTitle"]}</div>
-    <div style="font-size:10px; letter-spacing:.16em; text-transform:uppercase; color:#6e84a0;">{data["bandLabel"]}</div>
+    <div style="font-size:10px; letter-spacing:.16em; text-transform:uppercase; color:#b8cce0;">{data["bandLabel"]}</div>
   </div>
 
   <div style="padding:16px 44px 0; flex:1; display:flex; flex-direction:column;">
@@ -165,7 +165,7 @@ def build_report_html_generic(data: dict, font_dir: str | None = None) -> str:
     <div style="margin-top:10px; padding-top:0; margin-bottom:20px;">
       <div style="background:#f0f4f8; border-radius:3px; padding:11px 14px;">
         <div style="font-size:8px; letter-spacing:.12em; text-transform:uppercase; color:#8a99ab; font-weight:700; margin-bottom:4px;">Disclaimer</div>
-        <div style="font-size:8.5px; color:#7a8a9c; line-height:1.5;">{data["disclaimerText"]}</div>
+        <div style="font-size:8.5px; color:#5a6b7e; line-height:1.5;">{data["disclaimerText"]}</div>
       </div>
     </div>
   </div>

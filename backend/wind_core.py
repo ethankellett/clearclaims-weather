@@ -480,7 +480,7 @@ def build_wind_report_data(*, report_id, address_label, lat, lon, date_of_loss,
         "dateOfLoss": f"{date_of_loss:%B %d, %Y}", "propertyAddress": address_label,
         "claimRef": claim_ref or "—", "coordinates": coord,
         "contactUrl": contact_url, "contactCity": contact_city,
-        "bandLabel": "Wind Analysis", "reportTitle": "Wind Verification Report",
+        "bandLabel": "Estimate &middot; Not an inspection", "reportTitle": "Wind Verification Report",
         "flag": detected,
         "theme": _theme,
         "statusText": ("Detected" if detected else

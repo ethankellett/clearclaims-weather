@@ -1423,7 +1423,7 @@ _HAIL_REPORT_TEMPLATE = """<!DOCTYPE html>
 
   .titleband {{ background: #0b1626; padding: 9px 40px; display: flex; align-items: baseline; justify-content: space-between; }}
   .titleband h1 {{ font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 27px; color: #f0f4f8; letter-spacing: .2px; }}
-  .titleband .kick {{ font-size: 12px; font-weight: 500; letter-spacing: .28em; text-transform: uppercase; color: #5a6b7e; }}
+  .titleband .kick {{ font-size: 11px; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; color: #b8cce0; white-space: nowrap; }}
 
   /* Absolutely positioned + clipped: absolute boxes never fragment across
      pages in WeasyPrint, so the body region can NEVER spawn an extra sheet —
@@ -1497,7 +1497,7 @@ _HAIL_REPORT_TEMPLATE = """<!DOCTYPE html>
 
   .disc {{ margin-top: 4px; background: #f0f4f8; border-radius: 8px; padding: 5px 16px; }}
   .disc .dl {{ font-size: 9px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #8a99ab; margin-bottom: 5px; }}
-  .disc p {{ font-size: 8.5px; color: #8a99ab; line-height: 1.3; }}
+  .disc p {{ font-size: 8.5px; color: #5a6b7e; line-height: 1.3; }}
   .disc b, .disc strong {{ color: #5a6b7e; }}
 
   .spacer {{ display: none; }}
@@ -2008,7 +2008,7 @@ def build_report_html(data: dict, font_dir: str | None = None) -> str:
         contact_url=data.get("contactUrl", "clearclaimsco.co"),
         contact_city=data.get("contactCity", "support@clearclaimsco.co"),
         report_title=data.get("reportTitle", "Radar-Based Hail Estimate Report"),
-        band_label=data.get("bandLabel", "Weather Analysis"),
+        band_label=data.get("bandLabel", "Estimate &middot; Not an inspection"),
         report_id=data["reportId"],
         report_date=data["dateGenerated"],
         generated_utc=data.get("generatedUtc", data["dateGenerated"]),

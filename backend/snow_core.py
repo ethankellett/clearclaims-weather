@@ -422,7 +422,7 @@ def build_snow_report_data(*, report_id, address_label, lat, lon, date_of_loss,
         "dateOfLoss": f"{date_of_loss:%B %d, %Y}", "propertyAddress": address_label,
         "claimRef": claim_ref or "—", "coordinates": coord,
         "contactUrl": contact_url, "contactCity": contact_city,
-        "bandLabel": "Snow Analysis", "reportTitle": "Snow Verification Report",
+        "bandLabel": "Estimate &middot; Not an inspection", "reportTitle": "Snow Verification Report",
         "flag": bool(detected),
         "theme": _theme,
         "statusText": ("Load Present" if detected else

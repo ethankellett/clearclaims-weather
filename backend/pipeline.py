@@ -87,7 +87,7 @@ def generate_report(
     contact_url: str = "clearclaimsco.co",
     contact_city: str = "Rapid City, SD",
     report_title: str = "Radar-Based Hail Estimate Report",
-    band_label: str = "Weather Analysis",
+    band_label: str = "Estimate &middot; Not an inspection",
     font_dir: str | None = None,
     out_dir: str | None = None,
     _grib_paths: list | None = None,   # test seam: skip S3 if provided
